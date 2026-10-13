@@ -1,0 +1,79 @@
+/**
+ * The only file that may contain color literals. Everything else uses these variables.
+ * Notion-style: warm neutrals, thin borders, soft colored tags. Light is :root, dark is .dark.
+ */
+:root {
+  --bg: #ffffff;
+  --bg-sidebar: #f7f7f5;
+  --bg-hover: #f1f1ef;
+  --bg-selected: #e9f1fb;
+  --bg-sunken: #f7f7f5;
+  --text: #37352f;
+  --text-muted: #6f6e69;
+  --text-faint: #9b9a97;
+  --border: #e9e9e7;
+  --border-strong: #d3d1cb;
+  --accent: #1a6fc4;
+  --accent-hover: #155ba1;
+  --accent-text: #ffffff;
+  --focus-ring: #1a6fc4;
+  --danger: #c4372f;
+  --danger-hover: #a52d26;
+  --overlay: rgba(15, 15, 15, 0.45);
+  --shadow-pop: 0 4px 16px rgba(15, 15, 15, 0.12), 0 0 0 1px rgba(15, 15, 15, 0.06);
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --sidebar-width: 224px;
+  --content-width: 1200px;
+
+  --tag-gray-bg: #e3e2e0;   --tag-gray-fg: #32302c;
+  --tag-brown-bg: #eee0da;  --tag-brown-fg: #442a1e;
+  --tag-orange-bg: #fadec9; --tag-orange-fg: #6b3410;
+  --tag-yellow-bg: #fdecc8; --tag-yellow-fg: #5c4309;
+  --tag-green-bg: #dbeddb;  --tag-green-fg: #1c3829;
+  --tag-blue-bg: #d3e5ef;   --tag-blue-fg: #183347;
+  --tag-purple-bg: #e8deee; --tag-purple-fg: #412454;
+  --tag-pink-bg: #f5e0e9;   --tag-pink-fg: #5a1a38;
+  --tag-red-bg: #ffe2dd;    --tag-red-fg: #5d1715;
+  --tag-teal-bg: #d3ece8;   --tag-teal-fg: #123b36;
+}
+
+.dark {
+  --bg: #191919;
+  --bg-sidebar: #202020;
+  --bg-hover: #2a2a2a;
+  --bg-selected: #243246;
+  --bg-sunken: #202020;
+  --text: #e6e6e5;
+  --text-muted: #9b9b9a;
+  --text-faint: #7d7d7c;
+  --border: #2f2f2f;
+  --border-strong: #454545;
+  --accent: #4a9eed;
+  --accent-hover: #6cb0f2;
+  --accent-text: #0f1a26;
+  --focus-ring: #4a9eed;
+  --danger: #f0746b;
+  --danger-hover: #f59089;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --shadow-pop: 0 4px 16px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.08);
+
+  --tag-gray-bg: #3f4244;   --tag-gray-fg: #e6e6e5;
+  --tag-brown-bg: #4a3228;  --tag-brown-fg: #e8cdbd;
+  --tag-orange-bg: #5c3b23; --tag-orange-fg: #f5c9a3;
+  --tag-yellow-bg: #56452a; --tag-yellow-fg: #f3d99a;
+  --tag-green-bg: #2b4a3a;  --tag-green-fg: #bfe3cc;
+  --tag-blue-bg: #28456c;   --tag-blue-fg: #bcd6f5;
+  --tag-purple-bg: #492f64; --tag-purple-fg: #dcc8f0;
+  --tag-pink-bg: #69314c;   --tag-pink-fg: #f3c4da;
+  --tag-red-bg: #6e3630;    --tag-red-fg: #f6c3bd;
+  --tag-teal-bg: #1f4a46;   --tag-teal-fg: #b6e4dd;
+}
